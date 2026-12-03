@@ -718,7 +718,7 @@ public class SequenceAnalysisController extends SpringActionController
                                 String relativePath = FileUtil.relativize(PipelineService.get().getPipelineRootSetting(run.getContainer()).getRootPath(), target, false);
                                 ActionURL url = PageFlowUtil.urlProvider(PipelineUrls.class).urlBrowse(sf.lookupContainer(), getViewContext().getActionURL(), relativePath);
                                 msg.append("Folder: ")
-                                    .append(LinkBuilder.simpleLink(target.getPath(), url).target("_blank"))
+                                    .append(LinkBuilder.simpleLink(target.getPath(), url).target("_blank").noOpener())
                                     .unsafeAppend("<br>")
                                     .append(InputBuilder.hidden().name("jobIds").value(sf.getRowId()));
                             }
