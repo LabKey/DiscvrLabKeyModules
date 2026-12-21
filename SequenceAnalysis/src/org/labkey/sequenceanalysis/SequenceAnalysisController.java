@@ -5016,7 +5016,7 @@ public class SequenceAnalysisController extends SpringActionController
         }
 
         @Override
-        public ModelAndView getConfirmView(UpdateExpDataPathForm form, BindException errors) throws Exception
+        public ModelAndView getConfirmView(UpdateExpDataPathForm form, BindException errors)
         {
             return new HtmlView(HtmlString.unsafe("This will update the DataFileUrl on the selected ExpData to the path provided. This should be a full URI, such as file:///my/path/myFile.txt." +
                     "<br><br>" +
@@ -5251,7 +5251,7 @@ public class SequenceAnalysisController extends SpringActionController
         }
 
         @Override
-        public ModelAndView getConfirmView(CreateExpDataForFileForm form, BindException errors) throws Exception
+        public ModelAndView getConfirmView(CreateExpDataForFileForm form, BindException errors)
         {
             return new HtmlView(HtmlString.unsafe("This will create a new ExpData with a DataFileUrl pointing to the provided URI. This should be a full URI, such as file:///my/path/myFile.txt." +
                     "<br><br>" +
